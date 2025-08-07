@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Recipe Results</h1>
+        <a href="/">← Back</a>
+        <ul class="recipe-list">
+            {% for recipe in recipes %}
+            <li>
+                <h2>{{ recipe.title }}</h2>
+                <img src="{{ recipe.image }}" alt="{{ recipe.title }}">
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+</body>
+</html>
